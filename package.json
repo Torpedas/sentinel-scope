@@ -1,0 +1,30 @@
+{
+  "name": "sentinel-scope",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SentinelScope — VALORANT & Game Changers Tactical Scouting, Placeable Sentinel Utility Heatmap & Operator Profiler (Cloud9 x JetBrains 2026)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:types": "tsc --noEmit",
+    "test:unit": "npx esbuild src/core/tacticalEngine.test.ts --bundle --platform=node --format=esm --outfile=dist-test/tacticalEngine.test.mjs && node --test dist-test/tacticalEngine.test.mjs",
+    "verify": "npm run test:types && npm run test:unit && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}

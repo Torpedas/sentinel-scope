@@ -1,0 +1,11 @@
+{
+  "name": "sentinel-scope",
+  "hackathon": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+  "category": "Category 1: VALORANT / Game Changers — Utility Placement & Operator Profiler",
+  "verifyCommand": "npm run verify",
+  "dataGuardrails": {
+    "externalDataEnv": "STL_DATA_DIR",
+    "defaultExternalPath": "../stl-hackathon-2026-grid-starter",
+    "forbiddenGitExtensions": [".zst", ".jsonl", ".csv", ".parquet", ".sqlite", ".duckdb"]
+  }
+}
